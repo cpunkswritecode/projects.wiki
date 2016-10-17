@@ -9,3 +9,7 @@
   * GitHub repos:
     * https://github.com/elimisteve/cryptag (command line tools, API for desktop apps to talk to, etc)
     * https://github.com/elimisteve/cryptask (task manager for Windows, Mac OS, and Linux)
+
+---
+
+* (Add yours here, or one you think we should support!)
