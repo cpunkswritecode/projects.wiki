@@ -1,11 +1,11 @@
-* [Tor](https://www.torproject.org/)
+* [Tor](https://www.torproject.org/) - Anonymous web browsing
   * GitHub: https://github.com/thetorproject
   * Other repos: https://gitweb.torproject.org/
 
-* [Signal](https://whispersystems.org/blog/signal/)
+* [Signal](https://whispersystems.org/blog/signal/) - Encrypted text messages and phone calls
   * GitHub: https://github.com/whispersystems
 
-* [CrypTag](https://www.cryptag.org/)
+* [CrypTag](https://www.cryptag.org/) - Platform/framework for creating secure apps
   * GitHub repos:
-    * https://github.com/elimisteve/cryptag
-    * https://github.com/elimisteve/cryptask
+    * https://github.com/elimisteve/cryptag (command line tools, API for desktop apps to talk to, etc)
+    * https://github.com/elimisteve/cryptask (task manager for Windows, Mac OS, and Linux)
