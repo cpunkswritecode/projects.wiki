@@ -10,5 +10,9 @@
     * https://github.com/cryptag/cryptag (command line tools, API for desktop apps to talk to, etc)
     * https://github.com/cryptag/cryptask (task manager for Windows, Mac OS, and Linux)
 
+* [SecureDrop](https://securedrop.org) - an open-source whistleblower submission system that media organizations can use to securely accept documents from and communicate with anonymous sources.
+  * Github: https://github.com/freedomofpress/securedrop
+  * See also: https://github.com/freedomofpress/fingerprint-securedrop - a machine-learning side-project on Tor website fingerprinting.
+
 
 * (Add yours here, or one you think we should support!)
