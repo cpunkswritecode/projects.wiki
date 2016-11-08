@@ -1,3 +1,6 @@
+* [Secure Polling System](http://securepollingsystem.org) - Drop-in unlimited participatory democracy
+  * GitHub: https://github.com/securepollingsystem
+
 * [Tor](https://www.torproject.org/) - Anonymous web browsing
   * GitHub: https://github.com/thetorproject
   * Other repos: https://gitweb.torproject.org/
