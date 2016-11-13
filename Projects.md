@@ -17,7 +17,10 @@
   * Github: https://github.com/freedomofpress/securedrop
   * See also: https://github.com/freedomofpress/fingerprint-securedrop - a machine-learning side-project on Tor website fingerprinting.
 
-* [LEAP Encryption Access Project](https://leap.se/) - a non-profit dedicated to giving all internet users access to secure communication.
+* [LEAP Encryption Access Project](https://leap.se/) - Project to give all internet users access to secure communication.
   * Github: https://github.com/leapcode
+
+* [Tails](http://tails.boum.org/)
+ 
 
 * (Add yours here, or one you think we should support!)
