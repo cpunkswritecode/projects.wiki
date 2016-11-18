@@ -22,5 +22,7 @@
 
 * [Tails](http://tails.boum.org/)
  
+* [Subgraph OS](https://subgraph.com/) - Adversary resistant computing platform
+  * Github: https://github.com/subgraph
 
 * (Add yours here, or one you think we should support!)
