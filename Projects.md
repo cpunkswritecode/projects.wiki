@@ -8,6 +8,9 @@
 * [Signal](https://whispersystems.org/blog/signal/) - Encrypted text messages and phone calls
   * GitHub: https://github.com/whispersystems
 
+* [Airborn OS](https://www.airbornos.com/) - Encrypted alternative to Google Docs
+  * Github: https://github.com/airbornos
+
 * [CrypTag](https://www.cryptag.org/) - Platform for creating secure, difficult-to-censor apps that can store their data anywhere (e.g., Dropbox, any other file-syncing service, Sandstorm, your own server, S3, IPFS, etc)
   * GitHub repos:
     * https://github.com/cryptag/cryptag (command line tools, API for desktop apps to talk to, etc)
